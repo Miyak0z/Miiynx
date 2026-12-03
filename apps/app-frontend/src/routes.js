@@ -6,6 +6,11 @@ export default new createRouter({
 	history: createWebHistory(),
 	routes: [
 		{
+			path: '/skins/studio',
+			name: 'SkinStudio',
+			component: () => import('@/pages/SkinStudio.vue'),
+		},
+		{
 			path: '/',
 			name: 'Home',
 			component: () => import('@/pages/Index.vue'),

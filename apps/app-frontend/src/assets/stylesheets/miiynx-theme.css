@@ -1,0 +1,56 @@
+/* Miiynx — tema sakura (rosa) sobre preto. Importado por último em main.js. */
+:root,
+.light-properties,
+html,
+.light {
+	--color-brand: #d6285a;
+	--color-brand-highlight: rgba(214, 40, 90, 0.22);
+	--color-brand-shadow: rgba(214, 40, 90, 0.7);
+	--color-button-bg-selected: var(--color-brand);
+	--loading-bar-gradient: linear-gradient(to right, #d6285a 0%, #ff6b97 100%);
+	--brand-gradient-bg: linear-gradient(0deg, rgba(214, 40, 90, 0.06) 0%, rgba(255, 143, 176, 0.12) 100%);
+	--brand-gradient-strong-bg: linear-gradient(270deg, #ffe3ec 10%, #fff1f5 100%);
+	--brand-gradient-border: rgba(214, 40, 90, 0.15);
+	--brand-gradient-fade-out-color: linear-gradient(to bottom, rgba(255, 241, 245, 0), #fff1f5 70%);
+}
+
+:root[data-theme='dark'],
+.dark-mode,
+.oled-mode {
+	--color-brand: #ff4d7e;
+	--color-brand-highlight: rgba(255, 77, 126, 0.22);
+	--color-brand-shadow: rgba(255, 77, 126, 0.7);
+	--color-button-bg-selected: var(--color-brand-highlight);
+	--color-button-text-selected: var(--color-brand);
+	--loading-bar-gradient: linear-gradient(to right, #ff4d7e 0%, #ff9ab8 100%);
+	--brand-gradient-bg: linear-gradient(0deg, rgba(60, 10, 25, 0.25) 0%, rgba(255, 77, 126, 0.08) 100%);
+	--brand-gradient-strong-bg: linear-gradient(270deg, #14080c 10%, #22101a 100%);
+	--brand-gradient-border: rgba(255, 143, 176, 0.1);
+	--brand-gradient-fade-out-color: linear-gradient(to bottom, rgba(24, 18, 22, 0), #19121a 80%);
+}
+
+.oled-mode {
+	--color-bg: #000000;
+	--color-raised-bg: #0b0508;
+}
+
+.retro-mode {
+	--color-brand: #ff4d7e;
+	--color-brand-highlight: #4a1527;
+	--color-ad: var(--color-brand-highlight);
+	--color-ad-raised: var(--color-brand);
+	--color-ad-highlight: var(--color-brand);
+}
+
+::selection {
+	background: rgba(255, 77, 126, 0.35);
+}
+
+/* Detalhes sakura: barras de rolagem e foco de teclado */
+* {
+	scrollbar-color: rgba(255, 77, 126, 0.45) transparent;
+}
+:focus-visible {
+	outline: 2px solid rgba(255, 77, 126, 0.75);
+	outline-offset: 2px;
+}

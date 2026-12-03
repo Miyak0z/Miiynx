@@ -3558,16 +3558,16 @@
     "defaultMessage": "서버 변경 시 파일 자동 업데이트"
   },
   "modal.open-in-app.get-app": {
-    "defaultMessage": "Modrinth App 받기"
+    "defaultMessage": "Miiynx 받기"
   },
   "modal.open-in-app.opening-automatically": {
-    "defaultMessage": "Modrinth App이 자동으로 열립니다..."
+    "defaultMessage": "Miiynx이 자동으로 열립니다..."
   },
   "modal.open-in-app.title": {
-    "defaultMessage": "Modrinth App 여는 중"
+    "defaultMessage": "Miiynx 여는 중"
   },
   "modal.open-in-app.why-use": {
-    "defaultMessage": "Modrinth App을 사용하는 이유"
+    "defaultMessage": "Miiynx을 사용하는 이유"
   },
   "modal.tabbed.collapse": {
     "defaultMessage": "접기"
@@ -6432,7 +6432,7 @@
     "defaultMessage": "새로운 서버"
   },
   "servers.list-empty.no-servers-description": {
-    "defaultMessage": "Modrinth App에서 모드를 설치하고, 친구를 초대해 함께 플레이하세요."
+    "defaultMessage": "Miiynx에서 모드를 설치하고, 친구를 초대해 함께 플레이하세요."
   },
   "servers.list-empty.one-click-mod-installs-description": {
     "defaultMessage": "즐겨찾는 모드들을 선택하고, 나머지는 저희에게 맡겨주세요."
@@ -6441,7 +6441,7 @@
     "defaultMessage": "원클릭 모드 설치"
   },
   "servers.list-empty.play-with-friends-description": {
-    "defaultMessage": "Modrinth App에서 한 번의 클릭으로 친구를 초대하고 서버를 플레이하세요."
+    "defaultMessage": "Miiynx에서 한 번의 클릭으로 친구를 초대하고 서버를 플레이하세요."
   },
   "servers.list-empty.play-with-friends-title": {
     "defaultMessage": "친구들과 플레이"
@@ -6807,7 +6807,7 @@
     "defaultMessage": "서버 주소 복사"
   },
   "servers.play.card.app.description": {
-    "defaultMessage": "Modrinth App을 사용하여 쉽게 플레이할 수 있습니다. 필수 콘텐츠를 나와 내 서버의 사용자들에게 자동으로 설치해 줍니다."
+    "defaultMessage": "Miiynx을 사용하여 쉽게 플레이할 수 있습니다. 필수 콘텐츠를 나와 내 서버의 사용자들에게 자동으로 설치해 줍니다."
   },
   "servers.play.card.app.invite-button": {
     "defaultMessage": "플레이어 초대"
@@ -6816,7 +6816,7 @@
     "defaultMessage": "서버 플레이"
   },
   "servers.play.card.app.title": {
-    "defaultMessage": "Modrinth App으로 플레이"
+    "defaultMessage": "Miiynx으로 플레이"
   },
   "servers.play.card.launcher.description": {
     "defaultMessage": "원하는 런처로 필수 콘텐츠를 설치하고 게임 내에서 서버 주소를 추가하여 참여하세요."
@@ -7236,7 +7236,7 @@
     "defaultMessage": "세계 구성하기"
   },
   "servers.setup.onboarding.step.invite-friends.description": {
-    "defaultMessage": "링크를 통해 서버에 친구를 초대하고 Modrinth App에서 몇 번의 클릭으로 참여할 수 있습니다."
+    "defaultMessage": "링크를 통해 서버에 친구를 초대하고 Miiynx에서 몇 번의 클릭으로 참여할 수 있습니다."
   },
   "servers.setup.onboarding.step.invite-friends.title": {
     "defaultMessage": "친구 초대하기"
@@ -7290,7 +7290,7 @@
     "defaultMessage": "영상 일시정지"
   },
   "servers.sharing-update.purchase-description": {
-    "defaultMessage": "서버를 얻고 친구와 바로 공유하세요. Modrinth App에서 수락하면 서버로 관리되는 인스턴스를 생성해 줍니다."
+    "defaultMessage": "서버를 얻고 친구와 바로 공유하세요. Miiynx에서 수락하면 서버로 관리되는 인스턴스를 생성해 줍니다."
   },
   "servers.sharing-update.resume": {
     "defaultMessage": "재개"
@@ -7461,7 +7461,7 @@
     "defaultMessage": "검색 결과"
   },
   "settings.language.coverage.app-tooltip": {
-    "defaultMessage": "Modrinth App의 약 {percentage}%가 이 언어로 제공됩니다."
+    "defaultMessage": "Miiynx의 약 {percentage}%가 이 언어로 제공됩니다."
   },
   "settings.language.coverage.label": {
     "defaultMessage": "{percentage}% 지원됨"

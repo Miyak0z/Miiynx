@@ -3561,16 +3561,16 @@
     "defaultMessage": "Mantiene los archivos actualizados cuando el servidor cambia"
   },
   "modal.open-in-app.get-app": {
-    "defaultMessage": "Obtener la Modrinth App"
+    "defaultMessage": "Obtener la Miiynx"
   },
   "modal.open-in-app.opening-automatically": {
-    "defaultMessage": "La Modrinth App se abrirá automáticamente..."
+    "defaultMessage": "La Miiynx se abrirá automáticamente..."
   },
   "modal.open-in-app.title": {
-    "defaultMessage": "Abriendo la Modrinth App"
+    "defaultMessage": "Abriendo la Miiynx"
   },
   "modal.open-in-app.why-use": {
-    "defaultMessage": "Por qué usar la Modrinth App"
+    "defaultMessage": "Por qué usar la Miiynx"
   },
   "modal.tabbed.collapse": {
     "defaultMessage": "Contraer"

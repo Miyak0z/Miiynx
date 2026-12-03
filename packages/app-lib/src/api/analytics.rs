@@ -15,13 +15,8 @@ use crate::state::Settings;
 ///
 /// `source` must be a PascalCase identifier of where in the app the action
 /// was initiated from.
-pub fn add_event(source: &'static str, event: AppEventType) {
-    if let Some(state) = State::get_if_initialized()
-        && let Some(analytics) = &state.analytics
-    {
-        analytics
-            .add_event(modrinth_app_analytics_sdk::create_event(source, event));
-    }
+pub fn add_event(_source: &'static str, _event: AppEventType) {
+    // Miiynx: telemetria desligada, nada é enfileirado nem enviado.
 }
 
 /// Replaces this installation's analytics ID with a new random one and

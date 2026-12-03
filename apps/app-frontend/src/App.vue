@@ -1,4 +1,5 @@
 <script setup>
+import MiiynxUpdateBanner from '@/components/ui/MiiynxUpdateBanner.vue'
 import { ModrinthApiError } from '@modrinth/api-client'
 import {
 	ArrowBigUpDashIcon,
@@ -12,6 +13,7 @@ import {
 	RefreshCwIcon,
 	ServerStackIcon,
 	SettingsIcon,
+	EditIcon,
 	ShirtIcon,
 	SpinnerIcon,
 	ToggleRightIcon,
@@ -340,9 +342,9 @@ const hasPlus = computed(
 			hasActivePride26Midas(authenticatedModrinthUser.value?.campaigns?.pride_26)),
 )
 const showAd = computed(
-	() => sidebarVisible.value && !hasPlus.value && credentials.value !== undefined,
+	() => false, // Miiynx: sem anúncios
 )
-const adConsentAvailable = computed(() => credentials.value !== undefined && !hasPlus.value)
+const adConsentAvailable = computed(() => false) // Miiynx: sem anúncios
 providePageContext({
 	hierarchicalSidebarAvailable: ref(true),
 	showAds: showAd,
@@ -1597,16 +1599,16 @@ const updatePopupMessages = defineMessages({
 	},
 	meteredBody: {
 		id: 'app.update-popup.body.metered',
-		defaultMessage: `Modrinth App v{version} is available now! Since you're on a metered network, we didn't automatically download it.`,
+		defaultMessage: `Miiynx v{version} is available now! Since you're on a metered network, we didn't automatically download it.`,
 	},
 	downloadedBody: {
 		id: 'app.update-popup.body.download-complete',
-		defaultMessage: `Modrinth App v{version} has finished downloading. Reload to update now, or automatically when you close Modrinth App.`,
+		defaultMessage: `Miiynx v{version} has finished downloading. Reload to update now, or automatically when you close Modrinth App.`,
 	},
 	linuxBody: {
 		id: 'app.update-popup.body.linux',
 		defaultMessage:
-			'Modrinth App v{version} is available. Use your package manager to update for the latest features and fixes!',
+			'Miiynx v{version} is available. Use your package manager to update for the latest features and fixes!',
 	},
 	reload: {
 		id: 'app.update-popup.reload',
@@ -1975,6 +1977,7 @@ provideAppUpdateDownloadProgress(appUpdateDownload)
 	<SplashScreen v-if="!stateFailed" ref="splashScreen" data-tauri-drag-region />
 	<div id="teleports"></div>
 	<AccountSwitchOverlay :show="isSwitchingAccount" />
+	<MiiynxUpdateBanner />
 	<div
 		v-if="stateInitialized"
 		class="app-grid-layout relative"
@@ -2058,6 +2061,9 @@ provideAppUpdateDownloadProgress(appUpdateDownload)
 				to="/skins"
 			>
 				<ShirtIcon />
+			</NavButton>
+			<NavButton v-tooltip.right="'Estúdio de skins'" to="/skins/studio">
+				<EditIcon />
 			</NavButton>
 			<NavButton
 				v-if="globalSyncedOptionsQuery.data.value?.screenshots"

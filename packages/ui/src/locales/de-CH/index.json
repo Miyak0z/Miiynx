@@ -3564,16 +3564,16 @@
     "defaultMessage": "Aktualisiere Dateien wenn der Server sich ändert"
   },
   "modal.open-in-app.get-app": {
-    "defaultMessage": "Modrinth App herunterladen"
+    "defaultMessage": "Miiynx herunterladen"
   },
   "modal.open-in-app.opening-automatically": {
-    "defaultMessage": "Die Modrinth App wird sich automatisch öffnen..."
+    "defaultMessage": "Die Miiynx wird sich automatisch öffnen..."
   },
   "modal.open-in-app.title": {
-    "defaultMessage": "Öffne Modrinth App"
+    "defaultMessage": "Öffne Miiynx"
   },
   "modal.open-in-app.why-use": {
-    "defaultMessage": "Warum die Modrinth App nutzen"
+    "defaultMessage": "Warum die Miiynx nutzen"
   },
   "modal.tabbed.collapse": {
     "defaultMessage": "Einklappen"
@@ -6483,7 +6483,7 @@
     "defaultMessage": "Installation von Mods mit nur einem Klick"
   },
   "servers.list-empty.play-with-friends-description": {
-    "defaultMessage": "Lade Freunde mit nur einem Klick über die Modrinth App zu deinem Server ein."
+    "defaultMessage": "Lade Freunde mit nur einem Klick über die Miiynx zu deinem Server ein."
   },
   "servers.list-empty.play-with-friends-title": {
     "defaultMessage": "Spiel mit Freunden"
@@ -6849,7 +6849,7 @@
     "defaultMessage": "Serveradresse kopieren"
   },
   "servers.play.card.app.description": {
-    "defaultMessage": "Am einfachsten spielst du mit der Modrinth App, die alle erforderlichen Inhalte automatisch für dich und die Spieler auf deinem Server installiert."
+    "defaultMessage": "Am einfachsten spielst du mit der Miiynx, die alle erforderlichen Inhalte automatisch für dich und die Spieler auf deinem Server installiert."
   },
   "servers.play.card.app.invite-button": {
     "defaultMessage": "Spieler einladen"
@@ -6858,7 +6858,7 @@
     "defaultMessage": "Server spielen"
   },
   "servers.play.card.app.title": {
-    "defaultMessage": "Mit Modrinth App spielen"
+    "defaultMessage": "Mit Miiynx spielen"
   },
   "servers.play.card.launcher.description": {
     "defaultMessage": "Installiere die benötigten Inhalte über deinen bevorzugten Launcher und gib anschließend im Spiel die Serveradresse ein, um dem Server beizutreten."
@@ -7278,7 +7278,7 @@
     "defaultMessage": "Konfiguriere deine Welt"
   },
   "servers.setup.onboarding.step.invite-friends.description": {
-    "defaultMessage": "Lade Freunde per Link auf deinen Server ein und lass sie mit einem Klick über die Modrinth App beitreten."
+    "defaultMessage": "Lade Freunde per Link auf deinen Server ein und lass sie mit einem Klick über die Miiynx beitreten."
   },
   "servers.setup.onboarding.step.invite-friends.title": {
     "defaultMessage": "Lade deine Freunde ein"
@@ -7332,7 +7332,7 @@
     "defaultMessage": "Video pausieren"
   },
   "servers.sharing-update.purchase-description": {
-    "defaultMessage": "Hol dir einen Server und teile ihn direkt mit Freunden. Wenn sie in der Modrinth App annehmen, erstellen wir für sie eine Instanz, die von deinem Server verwaltet wird."
+    "defaultMessage": "Hol dir einen Server und teile ihn direkt mit Freunden. Wenn sie in der Miiynx annehmen, erstellen wir für sie eine Instanz, die von deinem Server verwaltet wird."
   },
   "servers.sharing-update.resume": {
     "defaultMessage": "Fortsetzen"
@@ -7503,7 +7503,7 @@
     "defaultMessage": "Suchergebnisse"
   },
   "settings.language.coverage.app-tooltip": {
-    "defaultMessage": "Etwa {percentage}% der Modrinth App ist in dieser Sprache verfügbar."
+    "defaultMessage": "Etwa {percentage}% der Miiynx ist in dieser Sprache verfügbar."
   },
   "settings.language.coverage.label": {
     "defaultMessage": "{percentage}% unterstützt"

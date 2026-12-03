@@ -3552,16 +3552,16 @@
     "defaultMessage": "Otrzymuj aktualizacje plików, gdy zmienione są na serwerze"
   },
   "modal.open-in-app.get-app": {
-    "defaultMessage": "Pobierz Modrinth App"
+    "defaultMessage": "Pobierz Miiynx"
   },
   "modal.open-in-app.opening-automatically": {
-    "defaultMessage": "Modrinth App zostanie otwarte automatycznie..."
+    "defaultMessage": "Miiynx zostanie otwarte automatycznie..."
   },
   "modal.open-in-app.title": {
-    "defaultMessage": "Otwieranie Modrinth App"
+    "defaultMessage": "Otwieranie Miiynx"
   },
   "modal.open-in-app.why-use": {
-    "defaultMessage": "Czemu warto używać Modrinth App"
+    "defaultMessage": "Czemu warto używać Miiynx"
   },
   "modal.tabbed.collapse": {
     "defaultMessage": "Zwiń"
@@ -6825,7 +6825,7 @@
     "defaultMessage": "Kopiuj adres serwera"
   },
   "servers.play.card.app.description": {
-    "defaultMessage": "Najprostszym sposobem na grę jest Modrinth App, które automatycznie instaluje wymaganą zawartość dla Ciebie i graczy na Twoim serwerze."
+    "defaultMessage": "Najprostszym sposobem na grę jest Miiynx, które automatycznie instaluje wymaganą zawartość dla Ciebie i graczy na Twoim serwerze."
   },
   "servers.play.card.app.invite-button": {
     "defaultMessage": "Zaproś graczy"
@@ -6834,7 +6834,7 @@
     "defaultMessage": "Graj na serwerze"
   },
   "servers.play.card.app.title": {
-    "defaultMessage": "Graj przez Modrinth App"
+    "defaultMessage": "Graj przez Miiynx"
   },
   "servers.play.card.launcher.description": {
     "defaultMessage": "Zainstaluj wymaganą zawartość za pomocą preferowanego launchera, a następnie dodaj adres serwera w grze, aby dołączyć."
@@ -7302,7 +7302,7 @@
     "defaultMessage": "Wstrzymaj film"
   },
   "servers.sharing-update.purchase-description": {
-    "defaultMessage": "Zdobądź serwer i udostępnij go bezpośrednio znajomym. Gdy zaakceptują zaproszenie w Modrinth App, automatycznie otrzymają instancję zarządzaną przez Twój serwer."
+    "defaultMessage": "Zdobądź serwer i udostępnij go bezpośrednio znajomym. Gdy zaakceptują zaproszenie w Miiynx, automatycznie otrzymają instancję zarządzaną przez Twój serwer."
   },
   "servers.sharing-update.resume": {
     "defaultMessage": "Wznów"
@@ -7473,7 +7473,7 @@
     "defaultMessage": "Wyniki wyszukiwania"
   },
   "settings.language.coverage.app-tooltip": {
-    "defaultMessage": "Około {percentage}% Modrinth App jest dostępne w tym języku."
+    "defaultMessage": "Około {percentage}% Miiynx jest dostępne w tym języku."
   },
   "settings.language.coverage.label": {
     "defaultMessage": "{percentage}% wspierane"

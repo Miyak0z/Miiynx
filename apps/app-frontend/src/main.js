@@ -12,6 +12,7 @@ import { debugStartup, traceStartupStep } from '@/helpers/startup-debug'
 import i18nPlugin from '@/plugins/i18n'
 import i18nDebugPlugin from '@/plugins/i18n-debug'
 import router from '@/routes'
+import '@/assets/stylesheets/miiynx-theme.css'
 
 debugStartup('Frontend entry module evaluated')
 const app = createApp(App)

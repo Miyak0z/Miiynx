@@ -3564,16 +3564,16 @@
     "defaultMessage": "服务器更改时保持文件更新"
   },
   "modal.open-in-app.get-app": {
-    "defaultMessage": "获取 Modrinth App"
+    "defaultMessage": "获取 Miiynx"
   },
   "modal.open-in-app.opening-automatically": {
-    "defaultMessage": "Modrinth App 将自动打开……"
+    "defaultMessage": "Miiynx 将自动打开……"
   },
   "modal.open-in-app.title": {
-    "defaultMessage": "正在打开 Modrinth App"
+    "defaultMessage": "正在打开 Miiynx"
   },
   "modal.open-in-app.why-use": {
-    "defaultMessage": "为何使用 Modrinth App"
+    "defaultMessage": "为何使用 Miiynx"
   },
   "modal.tabbed.collapse": {
     "defaultMessage": "折叠"
@@ -6474,7 +6474,7 @@
     "defaultMessage": "添加服务器"
   },
   "servers.list-empty.no-servers-description": {
-    "defaultMessage": "安装模组、邀请好友并一起畅玩，这一切都能在 Modrinth App 中轻松完成。"
+    "defaultMessage": "安装模组、邀请好友并一起畅玩，这一切都能在 Miiynx 中轻松完成。"
   },
   "servers.list-empty.one-click-mod-installs-description": {
     "defaultMessage": "选出你最喜欢的模组，其余的交给我们来处理。"
@@ -6483,7 +6483,7 @@
     "defaultMessage": "一键安装模组"
   },
   "servers.list-empty.play-with-friends-description": {
-    "defaultMessage": "邀请好友通过 Modrinth App 一键启动游玩您的服务器。"
+    "defaultMessage": "邀请好友通过 Miiynx 一键启动游玩您的服务器。"
   },
   "servers.list-empty.play-with-friends-title": {
     "defaultMessage": "与好友同乐"
@@ -6849,7 +6849,7 @@
     "defaultMessage": "复制服务器地址"
   },
   "servers.play.card.app.description": {
-    "defaultMessage": "最省事的游玩方式是使用 Modrinth App，它会自动为你和服务器上的玩家安装所有必需的内容。"
+    "defaultMessage": "最省事的游玩方式是使用 Miiynx，它会自动为你和服务器上的玩家安装所有必需的内容。"
   },
   "servers.play.card.app.invite-button": {
     "defaultMessage": "邀请玩家"
@@ -6858,7 +6858,7 @@
     "defaultMessage": "游玩服务器"
   },
   "servers.play.card.app.title": {
-    "defaultMessage": "使用 Modrinth App 游玩"
+    "defaultMessage": "使用 Miiynx 游玩"
   },
   "servers.play.card.launcher.description": {
     "defaultMessage": "用你惯用的启动器安装必需内容，然后在游戏内添加服务器地址即可加入。"
@@ -7278,7 +7278,7 @@
     "defaultMessage": "配置你的世界"
   },
   "servers.setup.onboarding.step.invite-friends.description": {
-    "defaultMessage": "用一条链接邀请好友加入你的服务器，他们只需在 Modrinth App 里点一下就能加入。"
+    "defaultMessage": "用一条链接邀请好友加入你的服务器，他们只需在 Miiynx 里点一下就能加入。"
   },
   "servers.setup.onboarding.step.invite-friends.title": {
     "defaultMessage": "邀请你的朋友"
@@ -7332,7 +7332,7 @@
     "defaultMessage": "暂停视频"
   },
   "servers.sharing-update.purchase-description": {
-    "defaultMessage": "获取服务器并直接分享给好友。对方在 Modrinth App 中接受后，我们会为其创建一个由你的服务器管理的实例。"
+    "defaultMessage": "获取服务器并直接分享给好友。对方在 Miiynx 中接受后，我们会为其创建一个由你的服务器管理的实例。"
   },
   "servers.sharing-update.resume": {
     "defaultMessage": "继续播放"
@@ -7503,7 +7503,7 @@
     "defaultMessage": "搜索结果"
   },
   "settings.language.coverage.app-tooltip": {
-    "defaultMessage": "该语言的 Modrinth App 翻译完成度约为 {percentage}%。"
+    "defaultMessage": "该语言的 Miiynx 翻译完成度约为 {percentage}%。"
   },
   "settings.language.coverage.label": {
     "defaultMessage": "已翻译 {percentage}%"

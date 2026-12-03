@@ -3516,16 +3516,16 @@
     "defaultMessage": "Зберігання файлів оновленими, попри зміни сервера"
   },
   "modal.open-in-app.get-app": {
-    "defaultMessage": "Отримати Modrinth App"
+    "defaultMessage": "Отримати Miiynx"
   },
   "modal.open-in-app.opening-automatically": {
-    "defaultMessage": "Modrinth App відкриється автоматично…"
+    "defaultMessage": "Miiynx відкриється автоматично…"
   },
   "modal.open-in-app.title": {
-    "defaultMessage": "Відкриття Modrinth App"
+    "defaultMessage": "Відкриття Miiynx"
   },
   "modal.open-in-app.why-use": {
-    "defaultMessage": "Навіщо використовувати Modrinth App"
+    "defaultMessage": "Навіщо використовувати Miiynx"
   },
   "modal.tabbed.collapse": {
     "defaultMessage": "Згорнути"
@@ -6798,7 +6798,7 @@
     "defaultMessage": "Скопіювати адресу сервера"
   },
   "servers.play.card.app.description": {
-    "defaultMessage": "Найпростіше грати з Modrinth App, який автоматично встановлює весь необхідний уміст для вас і всіх гравців на вашому сервері."
+    "defaultMessage": "Найпростіше грати з Miiynx, який автоматично встановлює весь необхідний уміст для вас і всіх гравців на вашому сервері."
   },
   "servers.play.card.app.invite-button": {
     "defaultMessage": "Запросити гравців"
@@ -6807,7 +6807,7 @@
     "defaultMessage": "Запустити сервер"
   },
   "servers.play.card.app.title": {
-    "defaultMessage": "Грати через Modrinth App"
+    "defaultMessage": "Грати через Miiynx"
   },
   "servers.play.card.launcher.description": {
     "defaultMessage": "Установіть обовʼязковий уміст через бажаний запускач та додайте адресу сервера в грі, щоб приєднатися."
@@ -7281,7 +7281,7 @@
     "defaultMessage": "Призупинити відео"
   },
   "servers.sharing-update.purchase-description": {
-    "defaultMessage": "Отримайте сервер та діліться ним із друзями. Коли вони отримають його в Modrinth App, ми створимо для них примірник, який керується вашим сервером."
+    "defaultMessage": "Отримайте сервер та діліться ним із друзями. Коли вони отримають його в Miiynx, ми створимо для них примірник, який керується вашим сервером."
   },
   "servers.sharing-update.resume": {
     "defaultMessage": "Продовжити"
@@ -7452,7 +7452,7 @@
     "defaultMessage": "Результати пошуку"
   },
   "settings.language.coverage.app-tooltip": {
-    "defaultMessage": "Близько {percentage}% Modrinth App доступно цією мовою."
+    "defaultMessage": "Близько {percentage}% Miiynx доступно цією мовою."
   },
   "settings.language.coverage.label": {
     "defaultMessage": "Підтримується на {percentage}%"

@@ -3315,16 +3315,16 @@
     "defaultMessage": "Garder les fichiers à jour quand le serveur change"
   },
   "modal.open-in-app.get-app": {
-    "defaultMessage": "Obtenir Modrinth App"
+    "defaultMessage": "Obtenir Miiynx"
   },
   "modal.open-in-app.opening-automatically": {
-    "defaultMessage": "Modrinth App s'ouvrira automatiquement..."
+    "defaultMessage": "Miiynx s'ouvrira automatiquement..."
   },
   "modal.open-in-app.title": {
     "defaultMessage": "L'application Modrinth est en cours d'ouverture"
   },
   "modal.open-in-app.why-use": {
-    "defaultMessage": "Pourquoi utiliser Modrinth App"
+    "defaultMessage": "Pourquoi utiliser Miiynx"
   },
   "modal.tabbed.collapse": {
     "defaultMessage": "Réduire"
@@ -6186,7 +6186,7 @@
     "defaultMessage": "Jouer au serveur"
   },
   "servers.play.card.app.title": {
-    "defaultMessage": "Jouer avec Modrinth App"
+    "defaultMessage": "Jouer avec Miiynx"
   },
   "servers.play.card.launcher.download-button": {
     "defaultMessage": "Télécharger le modpack"

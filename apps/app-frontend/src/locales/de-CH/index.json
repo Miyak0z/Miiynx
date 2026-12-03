@@ -222,7 +222,7 @@
     "message": "Versteckte Instanzen"
   },
   "app.behavior-settings.refocus-on-game-close.description": {
-    "message": "Bringe die Modrinth App in den Vordergrund, wenn Minecraft beendet wird."
+    "message": "Bringe die Miiynx in den Vordergrund, wenn Minecraft beendet wird."
   },
   "app.behavior-settings.refocus-on-game-close.title": {
     "message": "App neu fokussieren, wenn Minecraft geschlossen wird"
@@ -537,7 +537,7 @@
     "message": "Instanz anzeigen"
   },
   "app.hosting.update-required.description": {
-    "message": "Du musst aktualisieren, um Modrinth Hosting durch die Modrinth App zu verwenden"
+    "message": "Du musst aktualisieren, um Modrinth Hosting durch die Miiynx zu verwenden"
   },
   "app.hosting.update-required.download": {
     "message": "Zum Aktualisieren herunterladen"
@@ -546,7 +546,7 @@
     "message": "Begeisterter Modrinth-Bot"
   },
   "app.hosting.update-required.title": {
-    "message": "Update der Modrinth App erforderlich"
+    "message": "Update der Miiynx erforderlich"
   },
   "app.install.phase.downloading_content": {
     "message": "Inhalte werden heruntergeladen"
@@ -654,7 +654,7 @@
     "message": "Deine Änderungen wurden noch nicht geteilt"
   },
   "app.instance.admonitions.shared-instance.owner-update-body": {
-    "message": "Du hast von einer anderen Installation der Modrinth App ein Update für diese geteilte Instanz gesendet. Lade die neuesten Änderungen herunter, um sie weiter von hier aus zu verwalten."
+    "message": "Du hast von einer anderen Installation der Miiynx ein Update für diese geteilte Instanz gesendet. Lade die neuesten Änderungen herunter, um sie weiter von hier aus zu verwalten."
   },
   "app.instance.admonitions.shared-instance.owner-update-button": {
     "message": "Update herunterladen"
@@ -1416,7 +1416,7 @@
     "message": "Veröffentlichung von {count} geteilten Instanzen aufheben und verlassen"
   },
   "app.library.unpublish-shared-instance.modal.admonition-body": {
-    "message": "{count, plural, one {Dadurch wird die geteilte Instanz von den Servern von Modrinth gelöscht. Personen, die sie in der Modrinth App nutzen, erhalten keine Updates mehr, und sie wird aus deiner Bibliothek entfernt.} other {Dadurch werden diese geteilten Instanzen von den Servern von Modrinth gelöscht. Personen, die sie in der Modrinth App nutzen, erhalten keine Updates mehr, und sie werden aus deiner Bibliothek entfernt.}}"
+    "message": "{count, plural, one {Dadurch wird die geteilte Instanz von den Servern von Modrinth gelöscht. Personen, die sie in der Miiynx nutzen, erhalten keine Updates mehr, und sie wird aus deiner Bibliothek entfernt.} other {Dadurch werden diese geteilten Instanzen von den Servern von Modrinth gelöscht. Personen, die sie in der Miiynx nutzen, erhalten keine Updates mehr, und sie werden aus deiner Bibliothek entfernt.}}"
   },
   "app.library.unpublish-shared-instance.modal.admonition-header": {
     "message": "{count, plural, one {Du hebst die Veröffentlichung einer geteilten Instanz auf} other {Du hebst die Veröffentlichung von # geteilten Instanzen auf}}"
@@ -1530,7 +1530,7 @@
     "message": "Von einer anderen Installation gesendet"
   },
   "app.modal.update-to-play.owner-description": {
-    "message": "Diese Änderungen wurden von einer anderen Installation der Modrinth App gesendet. Nicht gesendete Änderungen an geteilten Inhalten auf dieser Installation werden ersetzt."
+    "message": "Diese Änderungen wurden von einer anderen Installation der Miiynx gesendet. Nicht gesendete Änderungen an geteilten Inhalten auf dieser Installation werden ersetzt."
   },
   "app.modal.update-to-play.owner-header": {
     "message": "Update verfügbar"
@@ -1845,7 +1845,7 @@
     "message": "Server mit Freunden teilen"
   },
   "app.settings.app-version": {
-    "message": "Modrinth App {version}"
+    "message": "Miiynx {version}"
   },
   "app.settings.default-instance-options.environment-variables.description": {
     "message": "Umgebungsvariablen, die beim Starten einer Instanz gesetzt werden."
@@ -2958,7 +2958,7 @@
     "message": "Werbung ermöglicht Modrinth und finanziert die Auszahlungen an die Ersteller. Unsere Partner speichern möglicherweise Cookies in der App oder greifen auf diese zu, um Werbung zu personalisieren und die Leistung zu messen. Du kannst dies unten deaktivieren oder deine Einstellungen verwalten."
   },
   "app.settings.privacy.discord-rich-presence.description": {
-    "message": "Zeige die Modrinth App als deine aktuelle Aktivität auf Discord an. Rich Presence, die von Mods zu Instanzen hinzugefügt wird, ist davon nicht betroffen. Erfordert einen Neustart der App."
+    "message": "Zeige die Miiynx als deine aktuelle Aktivität auf Discord an. Rich Presence, die von Mods zu Instanzen hinzugefügt wird, ist davon nicht betroffen. Erfordert einen Neustart der App."
   },
   "app.settings.privacy.discord-rich-presence.title": {
     "message": "Discord Rich Presence"
@@ -2970,7 +2970,7 @@
     "message": "Telemetrie aktivieren"
   },
   "app.settings.privacy.telemetry.installation-id.description": {
-    "message": "Die Installations-ID ist eine zufällig erzeugte Kennung für diese Installation der Modrinth App. Diese ist nicht mit deinem Namen, deiner E-Mail-Adresse oder deinem Konto verknüpft."
+    "message": "Die Installations-ID ist eine zufällig erzeugte Kennung für diese Installation der Miiynx. Diese ist nicht mit deinem Namen, deiner E-Mail-Adresse oder deinem Konto verknüpft."
   },
   "app.settings.privacy.telemetry.installation-id.title": {
     "message": "Installations-ID"
@@ -3018,7 +3018,7 @@
     "message": "Auf Standard ändern"
   },
   "app.settings.resource-management.app-directory.description": {
-    "message": "Wo die Modrinth App Instanzen und andere Dateien speichert."
+    "message": "Wo die Miiynx Instanzen und andere Dateien speichert."
   },
   "app.settings.resource-management.app-directory.modal.admonition-body": {
     "message": "Du kannst die Modrinth-App nicht nutzen, während wir deine Daten verschieben. Das kann eine Weile dauern."
@@ -3084,7 +3084,7 @@
     "message": "Pfad konnte nicht kopiert werden"
   },
   "app.settings.resource-management.app-directory.pending": {
-    "message": "Dein App-Verzeichnis wird beim nächsten Start von der Modrinth App nach {path} verschoben."
+    "message": "Dein App-Verzeichnis wird beim nächsten Start von der Miiynx nach {path} verschoben."
   },
   "app.settings.resource-management.app-directory.title": {
     "message": "App-Verzeichnis"
@@ -3636,7 +3636,7 @@
     "message": "Dein App-Verzeichnis wird verschoben..."
   },
   "app.survey.body": {
-    "message": "Könntest du ein paar Fragen zu deiner Erfahrung mit der Modrinth App beantworten?"
+    "message": "Könntest du ein paar Fragen zu deiner Erfahrung mit der Miiynx beantworten?"
   },
   "app.survey.footer": {
     "message": "Das Feedback geht direkt an das Modrinth-Team und wird helfen, zukünftige Updates zu gestalten!"
@@ -3735,13 +3735,13 @@
     "message": "Synchronisierte Ressourcenpakete"
   },
   "app.update-popup.body.download-complete": {
-    "message": "Modrinth App v{version} wurde heruntergeladen. Lade die App neu um jetzt zu aktualisieren, oder automatisch nach dem schliessen der Modrinth App."
+    "message": "Miiynx v{version} wurde heruntergeladen. Lade die App neu um jetzt zu aktualisieren, oder automatisch nach dem schliessen der Miiynx."
   },
   "app.update-popup.body.linux": {
-    "message": "Modrinth App v{version} ist verfügbar. Benutze deinen Paketmanager zum aktualisieren, um die neusten Features und Bugfixes zu erhalten!"
+    "message": "Miiynx v{version} ist verfügbar. Benutze deinen Paketmanager zum aktualisieren, um die neusten Features und Bugfixes zu erhalten!"
   },
   "app.update-popup.body.metered": {
-    "message": "Modrinth App v{version} ist jetzt verfügbar! Da du in einem begrenzten Netzwerk bist, haben wir es nicht automatisch heruntergeladen."
+    "message": "Miiynx v{version} ist jetzt verfügbar! Da du in einem begrenzten Netzwerk bist, haben wir es nicht automatisch heruntergeladen."
   },
   "app.update-popup.changelog": {
     "message": "Änderungen"
@@ -3792,7 +3792,7 @@
     "message": "Überspringen"
   },
   "app.welcome-screen.title": {
-    "message": "Willkommen bei Modrinth"
+    "message": "Willkommen bei Miiynx"
   },
   "app.world.server-modal.placeholder-address": {
     "message": "example.modrinth.gg"
@@ -4008,7 +4008,7 @@
     "message": "Geteilte Instanz trennen"
   },
   "installation-settings.unpublish-shared-instance.modal.admonition-body": {
-    "message": "Dadurch wird die geteilte Instanz von den Servern von Modrinth gelöscht. Personen, die diese in der Modrinth App nutzen, erhalten keine Updates mehr, aber deine lokale Instanz und deren Inhalte bleiben auf diesem Gerät erhalten."
+    "message": "Dadurch wird die geteilte Instanz von den Servern von Modrinth gelöscht. Personen, die diese in der Miiynx nutzen, erhalten keine Updates mehr, aber deine lokale Instanz und deren Inhalte bleiben auf diesem Gerät erhalten."
   },
   "instance.action.create-shortcut": {
     "message": "Verknüpfung erstellen"
@@ -4428,7 +4428,7 @@
     "message": "Netzwerkfehler"
   },
   "instance.shared-instance.owner-behind.text": {
-    "message": "Von einer anderen Installation der Modrinth App wurde eine neuere Version gesendet. Lade sie herunter und versuche es dann erneut."
+    "message": "Von einer anderen Installation der Miiynx wurde eine neuere Version gesendet. Lade sie herunter und versuche es dann erneut."
   },
   "instance.shared-instance.owner-behind.title": {
     "message": "Update konnte nicht gesendet werden"

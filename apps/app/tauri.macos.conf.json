@@ -7,7 +7,7 @@
 				"fullscreen": false,
 				"height": 800,
 				"resizable": true,
-				"title": "Modrinth App",
+				"title": "Miiynx",
 				"width": 1280,
 				"minHeight": 700,
 				"minWidth": 1100,
@@ -15,8 +15,8 @@
 				"zoomHotkeysEnabled": false,
 				"decorations": true,
 				"trafficLightPosition": {
-					"x": 15.0,
-					"y": 26.0
+					"x": 15,
+					"y": 26
 				}
 			}
 		]

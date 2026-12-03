@@ -3018,16 +3018,16 @@
     "defaultMessage": "Håll filer uppdaterade när servern ändras"
   },
   "modal.open-in-app.get-app": {
-    "defaultMessage": "Skaffa Modrinth App"
+    "defaultMessage": "Skaffa Miiynx"
   },
   "modal.open-in-app.opening-automatically": {
-    "defaultMessage": "Modrinth App kommer att öppnas automatiskt..."
+    "defaultMessage": "Miiynx kommer att öppnas automatiskt..."
   },
   "modal.open-in-app.title": {
-    "defaultMessage": "Öppnar Modrinth App"
+    "defaultMessage": "Öppnar Miiynx"
   },
   "modal.open-in-app.why-use": {
-    "defaultMessage": "Varför använda Modrinth App"
+    "defaultMessage": "Varför använda Miiynx"
   },
   "modal.tabbed.collapse": {
     "defaultMessage": "Fäll ihop"
@@ -5754,7 +5754,7 @@
     "defaultMessage": "Spela server"
   },
   "servers.play.card.app.title": {
-    "defaultMessage": "Spela med Modrinth App"
+    "defaultMessage": "Spela med Miiynx"
   },
   "servers.play.card.launcher.download-button": {
     "defaultMessage": "Ladda ner modpaket"
@@ -6126,7 +6126,7 @@
     "defaultMessage": "Sökresultat"
   },
   "settings.language.coverage.app-tooltip": {
-    "defaultMessage": "Runt {percentage} % av Modrinth App finns tillgängligt i det här språket."
+    "defaultMessage": "Runt {percentage} % av Miiynx finns tillgängligt i det här språket."
   },
   "settings.language.coverage.label": {
     "defaultMessage": "{percentage} % stött"

@@ -9,17 +9,24 @@
 	"bundle": {
 		"active": true,
 		"category": "Game",
-		"copyright": "",
-		"targets": "all",
+		"copyright": "© Scarlett's Enterprizes & TynxVlrCorp. Baseado no Modrinth App (GPL-3.0).",
+		"targets": [
+			"nsis"
+		],
 		"externalBin": [],
-		"icon": ["icons/128x128.png", "icons/128x128@2x.png", "icons/icon.icns", "icons/icon.ico"],
+		"icon": [
+			"icons/128x128.png",
+			"icons/128x128@2x.png",
+			"icons/icon.icns",
+			"icons/icon.ico"
+		],
 		"windows": {
 			"nsis": {
 				"installMode": "currentUser",
 				"installerHooks": "./nsis/hooks.nsi"
 			}
 		},
-		"longDescription": "",
+		"longDescription": "Miiynx é um launcher de Minecraft com estúdio de skins, baseado no código aberto do Modrinth App.",
 		"macOS": {
 			"minimumSystemVersion": "10.15",
 			"entitlements": "App.entitlements",
@@ -43,7 +50,7 @@
 				}
 			}
 		},
-		"shortDescription": "",
+		"shortDescription": "Launcher de Minecraft com estúdio de skins",
 		"linux": {
 			"deb": {
 				"depends": []
@@ -51,19 +58,25 @@
 		},
 		"fileAssociations": [
 			{
-				"ext": ["mrpack"],
+				"ext": [
+					"mrpack"
+				],
 				"mimeType": "application/x-modrinth-modpack+zip"
 			}
-		]
+		],
+		"publisher": "Scarlett's Enterprizes & TynxVlrCorp",
+		"createUpdaterArtifacts": false
 	},
-	"productName": "Modrinth App",
-	"version": "../app-frontend/package.json",
-	"mainBinaryName": "Modrinth App",
-	"identifier": "ModrinthApp",
+	"productName": "Miiynx",
+	"version": "1.0.0",
+	"mainBinaryName": "Miiynx",
+	"identifier": "Miiynx",
 	"plugins": {
 		"deep-link": {
 			"desktop": {
-				"schemes": ["modrinth"]
+				"schemes": [
+					"miiynx"
+				]
 			},
 			"mobile": []
 		}
@@ -78,7 +91,7 @@
 				"fullscreen": false,
 				"height": 800,
 				"resizable": true,
-				"title": "Modrinth App",
+				"title": "Miiynx",
 				"label": "main",
 				"width": 1280,
 				"minHeight": 700,
@@ -100,11 +113,18 @@
 				],
 				"enable": true
 			},
-			"capabilities": ["ads", "core", "plugins"],
+			"capabilities": [
+				"ads",
+				"core",
+				"plugins"
+			],
 			"csp": {
 				"default-src": "'self' customprotocol: asset:",
-				"connect-src": "ipc: http://ipc.localhost https://modrinth.com https://*.modrinth.com https://*.nodes.modrinth.com https://*.sentry.io https://api.mclo.gs http://textures.minecraft.net https://textures.minecraft.net https://js.stripe.com https://*.stripe.com wss://*.stripe.com https://*.intercom.io wss://*.intercom.io https://*.intercomcdn.com https://www.intercom-reporting.com https://app.getsentry.com wss://*.nodes.modrinth.com https://*.taila228c5.ts.net https://*.taila228c5.ts.net wss://*.taila228c5.ts.net https://kyros-test3.tail029726.ts.net wss://kyros-test3.tail029726.ts.net https://fill.papermc.io https://api.purpurmc.org 'self' data: blob:",
-				"font-src": ["https://cdn.modrinth.com/fonts/", "https://js.intercomcdn.com"],
+				"connect-src": "ipc: http://ipc.localhost https://modrinth.com https://*.modrinth.com https://*.nodes.modrinth.com https://*.sentry.io https://api.mclo.gs http://textures.minecraft.net https://textures.minecraft.net https://js.stripe.com https://*.stripe.com wss://*.stripe.com https://*.intercom.io wss://*.intercom.io https://*.intercomcdn.com https://www.intercom-reporting.com https://app.getsentry.com wss://*.nodes.modrinth.com https://*.taila228c5.ts.net https://*.taila228c5.ts.net wss://*.taila228c5.ts.net https://kyros-test3.tail029726.ts.net wss://kyros-test3.tail029726.ts.net https://fill.papermc.io https://api.purpurmc.org 'self' data: blob: https://api.github.com",
+				"font-src": [
+					"https://cdn.modrinth.com/fonts/",
+					"https://js.intercomcdn.com"
+				],
 				"img-src": "https: 'unsafe-inline' 'self' asset: http://asset.localhost http://textures.minecraft.net blob: data:",
 				"style-src": "'unsafe-inline' 'self'",
 				"script-src": "https://js.stripe.com https://widget.intercom.io https://js.intercomcdn.com https://tally.so/widgets/embed.js 'self'",

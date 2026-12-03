@@ -4,7 +4,7 @@
 import { onBeforeUnmount, onMounted, ref } from 'vue'
 
 const REPO = 'Miyak0z/Miiynx'
-const CURRENT = '1.0.1'
+const CURRENT = '1.0.2'
 
 const latest = ref(null)
 const url = ref('')

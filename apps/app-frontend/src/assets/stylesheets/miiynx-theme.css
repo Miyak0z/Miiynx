@@ -54,3 +54,17 @@ html,
 	outline: 2px solid rgba(255, 77, 126, 0.75);
 	outline-offset: 2px;
 }
+
+/* Verde do Modrinth (botoes Play, Installing, etiquetas) -> rosa sakura */
+:root,
+html,
+body,
+[data-theme],
+.light-properties,
+.light,
+.dark-mode,
+.oled-mode,
+.retro-mode {
+--color-green: #ff4d7e;
+--color-green-highlight: rgba(255, 77, 126, 0.22);
+}
